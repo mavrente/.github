@@ -1,22 +1,30 @@
 [![MAVRENTE](./banner.png)](https://mavrente.ru)
 
-MAVRENTE develops business software and industry-specific platforms.
+MAVRENTE develops software products, enterprise systems and digital solutions for businesses across industries.
 
-### Development
+## Areas of expertise
 
-- Web applications, backend systems, APIs and integrations
-- Modernization of existing software
-- Business process automation and AI integration
-- Product design, analytics, SEO and GEO
+- **Software Engineering:** custom software, web applications, backend architecture, APIs, integrations and modernization of existing systems.
+- **Enterprise Solutions:** business management platforms, CRM, learning management systems, document management and industry-specific software.
+- **AI & Automation:** AI integration, workflow automation and data processing.
+- **Product Engineering:** product architecture, UI/UX design, prototyping, development and continuous improvement.
+- **Digital Growth:** technical SEO, generative engine optimization (GEO), web analytics and digital product optimization.
 
-### Real estate software
+## Industry focus
 
-Our current product development focuses on a platform for real estate developers, covering property inventory, reservations, contracts, installment schedules, payments, expenses and access control.
+Real estate and construction, education, and business services.
 
-### Technology
+## Technology stack
 
-PHP, Laravel, TypeScript, Vue, PostgreSQL, Redis and Docker.
+| Area | Technologies |
+| --- | --- |
+| Backend | PHP, Laravel, REST APIs |
+| Frontend | JavaScript, TypeScript, Vue.js, React, Next.js, Svelte, Inertia.js |
+| Data | PostgreSQL, MySQL, Redis |
+| Web | HTML, CSS, Tailwind CSS, Vite |
+| Education & CMS | Moodle, WordPress, SportCMS |
+| Infrastructure | Linux, Docker, Git |
 
-### Contact
+## Contact
 
 [mavrente.ru](https://mavrente.ru) · [info@mavrente.ru](mailto:info@mavrente.ru)
